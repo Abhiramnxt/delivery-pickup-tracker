@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery & Pickup Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Delivery & Pickup Tracker</h1>
+        <p>Track order status easily</p>
+    </header>
+
+    <section class="stats">
+        <div class="stat-box">
+            <h2 id="totalOrders">0</h2>
+            <p>Total Orders</p>
+        </div>
+
+        <div class="stat-box">
+            <h2 id="pendingOrders">0</h2>
+            <p>Pending</p>
+        </div>
+
+        <div class="stat-box">
+            <h2 id="deliveredOrders">0</h2>
+            <p>Delivered</p>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <h2>Add New Order</h2>
+
+        <form id="orderForm">
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Customer Name"
+                required
+            >
+
+            <input
+                type="text"
+                id="productName"
+                placeholder="Product Name"
+                required
+            >
+
+            <select id="orderStatus">
+                <option value="Pending">Pending</option>
+                <option value="Ready for Pickup">Ready for Pickup</option>
+                <option value="Dispatched">Dispatched</option>
+                <option value="Delivered">Delivered</option>
+            </select>
+
+            <button type="submit">
+                Add Order
+            </button>
+        </form>
+    </section>
+
+    <section class="search-section">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Orders..."
+        >
+    </section>
+
+    <section class="orders-section">
+        <h2>Order List</h2>
+
+        <div id="ordersContainer">
+            <!-- Orders will appear here -->
+        </div>
+    </section>
+
+    <footer>
+        <p>Delivery & Pickup Tracker © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
